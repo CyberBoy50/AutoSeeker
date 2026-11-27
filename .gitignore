@@ -1,0 +1,15 @@
+# Never commit secrets, tokens, venvs, or bytecode.
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+*.env
+*.token
+*.pem
+*.key
+# Generated reports and local run artefacts
+report.json
+report.md
+*.log
